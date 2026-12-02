@@ -1,0 +1,27 @@
+{
+  "name": "testingpractice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asraar92/testingPractice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/asraar92/testingPractice/issues"
+  },
+  "homepage": "https://github.com/asraar92/testingPractice#readme",
+  "devDependencies": {
+    "@babel/core": "^8.1.4",
+    "@babel/preset-env": "^8.1.4",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2"
+  }
+}
